@@ -1,0 +1,41 @@
+# Binaries
+/netscan
+netscan-*
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Generated HTML output
+network-topology.html
+*.html
+
+# Go workspace file
+go.work
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dependency directories
+vendor/
+
+# Config files with secrets (keep template only)
+config/devices.yaml
+
+# Logs
+*.log
+
+# OS
+Thumbs.db

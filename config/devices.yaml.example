@@ -1,0 +1,17 @@
+# Network device configuration
+devices:
+  - name: "Main Mikrotik Switch"
+    type: mikrotik
+    host: 192.168.88.1
+    port: 8728
+    username: admin
+    password: your_password_here
+    enabled: true
+
+  # Add more devices here as needed
+  # - name: "Ruckus AP"
+  #   type: snmp
+  #   host: 192.168.88.10
+  #   snmp_community: public
+  #   snmp_version: 2c
+  #   enabled: true
